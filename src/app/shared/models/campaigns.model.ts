@@ -3210,6 +3210,10 @@ export const Campaigns = [
         index: '2026112101',
         name: '사냥의 연회 16화',
       },
+      {
+        index: '2026112801',
+        name: '사냥의 연회 17화',
+      },
     ]
   }
 ];
