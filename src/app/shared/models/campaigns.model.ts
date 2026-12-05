@@ -935,6 +935,7 @@ export const Campaigns = [
       {
         index: '95',
         name: '95화',
+        video: 'https://www.youtube.com/embed/nBEgBCBSO60',
       },
     ],
   },
@@ -3217,6 +3218,10 @@ export const Campaigns = [
       {
         index: '2026112801',
         name: '사냥의 연회 17화',
+      },
+      {
+        index: '2026120501',
+        name: '사냥의 연회 18화',
       },
     ]
   }
