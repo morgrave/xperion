@@ -3229,5 +3229,19 @@ export const Campaigns = [
         name: '사냥의 연회 18화',
       },
     ]
+  },
+  {
+    title: 'GOA',
+    label: '',
+    platform: 'ccfolia',
+    npcs: [
+    ],
+    logs: [
+      {
+        index: '2026120701',
+        name: '환상무림열전: 시험의 장 1화',
+        video: 'https://www.youtube.com/embed/IeI6UC3teEE',
+      },
+    ]
   }
 ];
