@@ -3232,7 +3232,7 @@ export const Campaigns = [
   },
   {
     title: 'GOA',
-    label: '',
+    label: '환상무림열전',
     platform: 'ccfolia',
     npcs: [
     ],
