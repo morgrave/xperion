@@ -942,6 +942,11 @@ export const Campaigns = [
         name: '96화',
         video: 'https://www.youtube.com/embed/o4FWWWFrnb4',
       },
+      {
+        index: '97',
+        name: '97화',
+        video: 'https://www.youtube.com/embed/1COjY2-DxUE',
+      },
     ],
   },
   {
