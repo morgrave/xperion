@@ -3247,6 +3247,11 @@ export const Campaigns = [
         name: '환상무림열전: 시험의 장 1화',
         video: 'https://www.youtube.com/embed/IeI6UC3teEE',
       },
+      {
+        index: '2026121401',
+        name: '환상무림열전: 시험의 장 2화',
+        video: 'https://www.youtube.com/embed/VghHmpGTNbw',
+      },
     ]
   }
 ];
