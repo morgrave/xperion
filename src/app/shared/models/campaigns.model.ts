@@ -3277,5 +3277,19 @@ export const Campaigns = [
         video: 'https://www.youtube.com/embed/qUlLh-X0dBg',
       },
     ]
+  },
+  {
+    title: 'SOE',
+    label: '제국의 그림자',
+    platform: 'roll20',
+    npcs: [
+    ],
+    logs: [
+      {
+        index: '2027010201',
+        name: '제국의 그림자 1화',
+        video: 'https://www.youtube.com/embed/gCi64YKpvdc',
+      },
+    ]
   }
 ];
